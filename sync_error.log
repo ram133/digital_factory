@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/cliffordhackett/digital_factory/sync_all.py", line 54, in <module>
+    run_sync()
+  File "/Users/cliffordhackett/digital_factory/sync_all.py", line 5, in run_sync
+    result = subprocess.run(["gh", "repo", "list", "ram133", "--limit", "100", "--json", "name,url,updatedAt,isPrivate"], capture_output=True, text=True)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 505, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 951, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 1821, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'gh'
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '//social_factory.py': [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "/Users/cliffordhackett/digital_factory/sync_all.py", line 56, in <module>
+    run_sync()
+  File "/Users/cliffordhackett/digital_factory/sync_all.py", line 16, in run_sync
+    with open("repo_inventory.json", "w") as f:
+OSError: [Errno 30] Read-only file system: 'repo_inventory.json'
