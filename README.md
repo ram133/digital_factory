@@ -1,10 +1,10 @@
-# Digital Factory Master Hub & Ecosystem
+# Digital Factory
 
-Managing **78** public open-source repositories and digital assets by RAM133.
+**The free-to-paid engine for building, shipping, and monetizing digital products.**
 
-## 🚀 Featured Assets & Monetization
-- **[Digital Factory Dashboard](https://ram133.github.io/digital_factory/)**: Live inventory, sitemap, and project catalog.
-- **Support Open Source**: [Support via PayPal](https://www.paypal.com/ncp/payment/YOUR_PAYPAL_ID)
+Live catalog → [ram133.github.io/digital_factory](https://ram133.github.io/digital_factory/)  
+Profile & full product list → [github.com/ram133](https://github.com/ram133)  
+Hire me live → [github.com/ram133/services](https://github.com/ram133/services) ($1/min)
 
 ## 📦 Repository Index
 - **[open-webui-cloud](None)**: Open source digital asset and utility.
