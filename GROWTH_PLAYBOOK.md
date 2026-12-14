@@ -4,6 +4,8 @@
 
 This playbook turns the Digital Factory ecosystem into a compounding free growth + free monetization system.
 
+**Last updated:** 2026-12-15 (ChST)
+
 ---
 
 ## Core Principles
@@ -17,17 +19,26 @@ This playbook turns the Digital Factory ecosystem into a compounding free growth
 
 ---
 
-## Flagship Priority List
+## Flagship Priority List (Current)
 
-| Priority | Repo | Primary Goal |
-|----------|------|--------------|
-| 1 | Affiliates27bot | Cash via affiliates + referral growth |
-| 2 | NEWS | Stars + Watchers + list growth |
-| 3 | flex-ai + GROK | AI agent attention + product upsell |
-| 4 | digital_factory + start-here | Hub / funnel |
-| 5 | cross-post-automation | Distribution leverage |
-| 6 | product-kit / micro-saas-kit / template-store | Digital product sales |
-| 7 | ethical-hacking-classes | Niche authority + services |
+| Priority | Repo | Primary Goal | Current Stars |
+|----------|------|--------------|---------------|
+| 1 | [Affiliates27bot](https://github.com/ram133/Affiliates27bot) | Cash via affiliates + referral growth | 1 |
+| 2 | [NEWS](https://github.com/ram133/NEWS) | Stars + Watchers + list growth | 1 |
+| 3 | [flex-ai](https://github.com/ram133/flex-ai) + [GROK](https://github.com/ram133/GROK) | AI agent attention + product upsell | 0 |
+| 4 | [digital_factory](https://github.com/ram133/digital_factory) + [start-here](https://github.com/ram133/start-here) | Hub / funnel | 0 |
+| 5 | [cross-post-automation](https://github.com/ram133/cross-post-automation) | Distribution leverage | 0 |
+| 6 | product-kit / micro-saas-kit / template-store | Digital product sales | 0 |
+| 7 | [ethical-hacking-classes](https://github.com/ram133/ethical-hacking-classes) | Niche authority + services | 0 |
+
+---
+
+## Immediate Actions Completed / Ready
+
+- [x] FUNDING.yml enhanced on NEWS, Affiliates27bot, GROK (GitHub Sponsors button now active)
+- [ ] Pin the top 6 flagships on profile
+- [ ] Add 6–10 accurate topics to every flagship
+- [ ] Ensure every flagship README has: one-line value prop, live demo, Star/Watch CTA, Sponsors soft ask, link to Affiliates27bot + NEWS
 
 ---
 
@@ -58,16 +69,17 @@ This playbook turns the Digital Factory ecosystem into a compounding free growth
 
 ## Free Monetization Levers
 
-### 1. Affiliates27bot (highest priority)
+### 1. Affiliates27bot (highest priority cash engine)
 - Grow the bot user base organically
-- Add high-converting free/affiliate deals regularly
+- Add high-converting free/affiliate deals regularly (use free affiliate networks or your own products)
 - Encourage users to share their referral links
 - Public leaderboard and redemption keep engagement high
 - All infrastructure free (Telegram + SQLite + GitHub Pages)
 
 ### 2. GitHub Sponsors
+- Sponsors button is now live on key repos
 - Mention on every major README
-- Keep the Sponsors page active and thank sponsors publicly when possible
+- Thank sponsors publicly when they appear
 
 ### 3. Digital Packs & Kits
 - Keep cores free
@@ -83,15 +95,16 @@ This playbook turns the Digital Factory ecosystem into a compounding free growth
 
 ---
 
-## Free Distribution Channels
+## Free Distribution Channels (2026)
 
-- GitHub Watch / Stars / Topics
+- GitHub Watch / Stars / Topics / Trending (velocity matters)
 - Telegram (Affiliates27bot + any free channels)
-- Cross-post automation (X, etc. — stay free-tier)
-- Relevant free communities (Reddit, Discord, Telegram groups) — follow rules, provide value first
+- Cross-post automation (X, etc. — stay free-tier / browser-based)
+- Relevant free communities (Reddit r/opensource, r/MachineLearning, r/SideProject, Discord, Telegram groups) — value first, follow rules
 - Awesome lists (clean PRs only)
-- Hacker News Show HN when something is genuinely useful
+- Hacker News Show HN when something is genuinely useful and novel
 - Organic X posts driven by the daily content loop
+- Dev.to / Hashnode free articles that link back to repos
 
 Never buy stars, never use paid promotion, never violate platform rules.
 
@@ -110,12 +123,27 @@ Optimize for real usage and referrals, not vanity alone.
 
 ---
 
-## 30-Day Free Sprint Ideas
+## 30-Day Free Sprint (Start Now)
 
-Week 1: Polish READMEs + topics + CTAs on the top 6 repos  
-Week 2: Grow Affiliates27bot (deals + organic shares) + push NEWS Watch  
-Week 3: Ship one visible improvement to flex-ai / GROK and cross-post it  
-Week 4: Submit to 3–5 relevant awesome lists + run a focused organic content push
+**Week 1 (Discoverability)**  
+- Polish READMEs + topics + CTAs on the top 6–8 repos  
+- Pin flagships on profile  
+- Confirm Sponsors button visible
+
+**Week 2 (Cash Engine)**  
+- Grow Affiliates27bot (add 5–10 quality deals, organic shares)  
+- Push NEWS Watch count  
+- Soft ask for Stars in every NEWS issue
+
+**Week 3 (AI Attention)**  
+- Ship one visible improvement to flex-ai or GROK  
+- Cross-post the update with clear "Star if useful" CTA  
+- Write one free Dev.to / X thread about the system
+
+**Week 4 (Compound)**  
+- Submit to 3–5 relevant awesome lists  
+- Run a focused organic content push  
+- Review traffic insights and double down on what works
 
 ---
 
