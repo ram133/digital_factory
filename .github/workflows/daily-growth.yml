@@ -1,0 +1,136 @@
+name: Daily Free Growth Engine
+
+# Runs every morning ChST (Guam time) — free infrastructure only
+# 6:00 AM ChST = 20:00 UTC previous day
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:          # allow manual runs
+
+permissions:
+  contents: write
+
+jobs:
+  growth-status:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate daily growth status (free only)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+
+          # Flagship repos to track (highest leverage)
+          REPOS=(
+            "ram133/Affiliates27bot"
+            "ram133/NEWS"
+            "ram133/GROK"
+            "ram133/flex-ai"
+            "ram133/digital_factory"
+            "ram133/start-here"
+            "ram133/cross-post-automation"
+            "ram133/ethical-hacking-classes"
+          )
+
+          DATE_CHST=$(TZ=Pacific/Guam date +"%Y-%m-%d %H:%M ChST")
+          DATE_UTC=$(date -u +"%Y-%m-%d %H:%M UTC")
+
+          cat > GROWTH_STATUS.md << 'HEADER'
+          # Daily Growth Status (Free Only)
+
+          **Prime directive:** Free resources only. No paid services, APIs, hosting, or ads.
+
+          Auto-updated every morning (ChST) by free GitHub Actions.
+
+          HEADER
+
+          # Fix the heredoc (remove leading spaces from the above)
+          cat > GROWTH_STATUS.md << EOF
+          # Daily Growth Status (Free Only)
+
+          **Prime directive:** Free resources only. No paid services, APIs, hosting, or ads.
+
+          Auto-updated every morning (ChST) by free GitHub Actions.
+
+          **Last run:** ${DATE_CHST} (${DATE_UTC})
+
+          ---
+
+          ## Flagship Snapshot
+
+          | Repo | Stars | Forks | Watchers | Open Issues | Link |
+          |------|------:|------:|---------:|------------:|------|
+          EOF
+
+          for FULL in ""${REPOS[@]}""; do
+            OWNER=$(echo "$FULL" | cut -d/ -f1)
+            REPO=$(echo "$FULL" | cut -d/ -f2)
+
+            # Free public API via GITHUB_TOKEN (no extra cost)
+            RESP=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
+                         -H "Accept: application/vnd.github+json" \
+                         "https://api.github.com/repos/${OWNER}/${REPO}")
+
+            STARS=$(echo "$RESP" | jq -r '.stargazers_count // 0')
+            FORKS=$(echo "$RESP" | jq -r '.forks_count // 0')
+            WATCH=$(echo "$RESP" | jq -r '.subscribers_count // 0')
+            ISSUES=$(echo "$RESP" | jq -r '.open_issues_count // 0')
+
+            echo "| **${REPO}** | ${STARS} | ${FORKS} | ${WATCH} | ${ISSUES} | [repo](https://github.com/${OWNER}/${REPO}) |" >> GROWTH_STATUS.md
+          done
+
+          cat >> GROWTH_STATUS.md << 'EOF'
+
+          ---
+
+          ## Free Monetization Levers (always active)
+
+          1. **Affiliates27bot** → [t.me/Affiliates27bot](https://t.me/Affiliates27bot)  
+             Personal referral links + deals. Highest priority cash engine.
+
+          2. **GitHub Sponsors** → [github.com/sponsors/ram133](https://github.com/sponsors/ram133)  
+             Soft CTA already present on flagship READMEs.
+
+          3. **Live sessions** → [services](https://github.com/ram133/services) — $1 / minute
+
+          4. **NEWS** → Watch the repo for free daily delivery + soft product mentions
+
+          ---
+
+          ## Free Popularity Actions (do these)
+
+          - [ ] Pin the top 6–8 flagships on the profile
+          - [ ] Add 6–10 accurate topics to every flagship
+          - [ ] Soft-ask for ⭐ and Watch in every NEWS issue
+          - [ ] Add fresh free/affiliate deals inside Affiliates27bot
+          - [ ] Share one high-signal free post (X / Reddit / Dev.to) linking a flagship
+
+          ---
+
+          ## Rules
+
+          - Stay 100% free infrastructure
+          - Never pay for stars, traffic, or tools that have free alternatives
+          - Help people first; monetization follows attention and trust
+
+          ---
+
+          **Star the flagships. Watch NEWS. Join Affiliates27bot. Support via Sponsors.**
+
+          Built and maintained with free tools only · Guam · ChST
+          EOF
+
+          # Also bump the simple activity timestamp
+          mkdir -p .github
+          echo "Last growth run: ${DATE_UTC}" > .github/last-growth.txt
+
+      - name: Commit and push status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GROWTH_STATUS.md .github/last-growth.txt
+          git commit -m "chore: daily free growth status $(date -u +%Y-%m-%d)" || echo "No changes to commit"
+          git push
