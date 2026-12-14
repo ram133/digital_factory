@@ -38,16 +38,6 @@ jobs:
           DATE_CHST=$(TZ=Pacific/Guam date +"%Y-%m-%d %H:%M ChST")
           DATE_UTC=$(date -u +"%Y-%m-%d %H:%M UTC")
 
-          cat > GROWTH_STATUS.md << 'HEADER'
-          # Daily Growth Status (Free Only)
-
-          **Prime directive:** Free resources only. No paid services, APIs, hosting, or ads.
-
-          Auto-updated every morning (ChST) by free GitHub Actions.
-
-          HEADER
-
-          # Fix the heredoc (remove leading spaces from the above)
           cat > GROWTH_STATUS.md << EOF
           # Daily Growth Status (Free Only)
 
@@ -65,7 +55,7 @@ jobs:
           |------|------:|------:|---------:|------------:|------|
           EOF
 
-          for FULL in ""${REPOS[@]}""; do
+          for FULL in "${REPOS[@]}"; do
             OWNER=$(echo "$FULL" | cut -d/ -f1)
             REPO=$(echo "$FULL" | cut -d/ -f2)
 
