@@ -1,93 +1,100 @@
 # Digital Factory
 
-**The free-to-paid engine for building, shipping, and monetizing digital products.**
+**The free-to-paid engine for building, shipping, and monetizing digital products — 100% free infrastructure.**
 
 Live catalog → [ram133.github.io/digital_factory](https://ram133.github.io/digital_factory/)  
-Profile & full product list → [github.com/ram133](https://github.com/ram133)  
-Hire me live → [github.com/ram133/services](https://github.com/ram133/services) ($1/min)
+Zero-cost entry → [start-here](https://github.com/ram133/start-here)  
+Profile → [github.com/ram133](https://github.com/ram133)
 
-## 📦 Repository Index
-- **[open-webui-cloud](None)**: Open source digital asset and utility.
-- **[guamcoin](None)**: Open source digital asset and utility.
-- **[digital_factory](None)**: Open source digital asset and utility.
-- **[deer-flow](None)**: Open source digital asset and utility.
-- **[agent](None)**: Open source digital asset and utility.
-- **[agentdb](None)**: Open source digital asset and utility.
-- **[api](None)**: Open source digital asset and utility.
-- **[devitils](None)**: Open source digital asset and utility.
-- **[odysseus](None)**: Open source digital asset and utility.
-- **[mcu_quantum_project](None)**: Open source digital asset and utility.
-- **[ram133](None)**: Open source digital asset and utility.
-- **[fastgpt-cloud](None)**: Open source digital asset and utility.
-- **[nocodb-cloud](None)**: Open source digital asset and utility.
-- **[DOCOMO](None)**: Open source digital asset and utility.
-- **[bot3](None)**: Open source digital asset and utility.
-- **[gyd](None)**: Open source digital asset and utility.
-- **[AI](None)**: Open source digital asset and utility.
-- **[micro-saas-kit](None)**: Open source digital asset and utility.
-- **[api-vault](None)**: Open source digital asset and utility.
-- **[audio-presets](None)**: Open source digital asset and utility.
-- **[design-assets](None)**: Open source digital asset and utility.
-- **[code-boilerplates](None)**: Open source digital asset and utility.
-- **[prompt-pack](None)**: Open source digital asset and utility.
-- **[template-store](None)**: Open source digital asset and utility.
-- **[niche-directory](None)**: Open source digital asset and utility.
-- **[asset-store](None)**: Open source digital asset and utility.
-- **[eliza](None)**: Open source digital asset and utility.
-- **[gas-microsaas](None)**: Open source digital asset and utility.
-- **[browser-use](None)**: Open source digital asset and utility.
-- **[nanoGPT](None)**: Open source digital asset and utility.
-- **[XActions](None)**: Open source digital asset and utility.
-- **[Scweet](None)**: Open source digital asset and utility.
-- **[ollama](None)**: Open source digital asset and utility.
-- **[oh-my-cli](None)**: Open source digital asset and utility.
-- **[Qwen3.8](None)**: Open source digital asset and utility.
-- **[ADA](None)**: Open source digital asset and utility.
-- **[rayswallet](None)**: Open source digital asset and utility.
-- **[x-tweet-scraper](None)**: Open source digital asset and utility.
-- **[qwen-code-action](None)**: Open source digital asset and utility.
-- **[cross-post-automation](None)**: Open source digital asset and utility.
-- **[MAX](None)**: Open source digital asset and utility.
-- **[langchain](None)**: Open source digital asset and utility.
-- **[AutoGPT](None)**: Open source digital asset and utility.
-- **[max-git-system](None)**: Open source digital asset and utility.
-- **[picoclaw](None)**: Open source digital asset and utility.
-- **[.github](None)**: Open source digital asset and utility.
-- **[apps-script-samples](None)**: Open source digital asset and utility.
-- **[openclaw](None)**: Open source digital asset and utility.
-- **[cli](None)**: Open source digital asset and utility.
-- **[twikit](None)**: Open source digital asset and utility.
-- **[Qwen](None)**: Open source digital asset and utility.
-- **[femtoclaw](None)**: Open source digital asset and utility.
-- **[stable-diffusion-webui](None)**: Open source digital asset and utility.
-- **[web-llm-chat](None)**: Open source digital asset and utility.
-- **[site-assets](None)**: Open source digital asset and utility.
-- **[2509](None)**: Open source digital asset and utility.
-- **[ChatGPT](None)**: Open source digital asset and utility.
-- **[Gemini](None)**: Open source digital asset and utility.
-- **[site-core](None)**: Open source digital asset and utility.
-- **[site-utils](None)**: Open source digital asset and utility.
-- **[site-api](None)**: Open source digital asset and utility.
-- **[site-ui](None)**: Open source digital asset and utility.
-- **[everything-claude-code](None)**: Open source digital asset and utility.
-- **[supabase](None)**: Open source digital asset and utility.
-- **[coin5](None)**: Open source digital asset and utility.
-- **[coin4](None)**: Open source digital asset and utility.
-- **[coin3](None)**: Open source digital asset and utility.
-- **[coin2](None)**: Open source digital asset and utility.
-- **[coin](None)**: Open source digital asset and utility.
-- **[raycoin](None)**: Open source digital asset and utility.
-- **[bot2](None)**: Open source digital asset and utility.
-- **[5](None)**: Open source digital asset and utility.
-- **[vuemmerce](None)**: Open source digital asset and utility.
-- **[jsonframe-cheerio](None)**: Open source digital asset and utility.
-- **[simple-ipn](None)**: Open source digital asset and utility.
-- **[How-to-Make-a-Computer-Operating-System](None)**: Open source digital asset and utility.
-- **[PHP-Download-Counter](None)**: Open source digital asset and utility.
-- **[jFeed](None)**: Open source digital asset and utility.
+> Everything here runs on free GitHub + GitHub Pages + GitHub Actions. No paid services required.
 
-## Tools & $9 Digital Pack
-Free open web utilities and optional $9 digital pack for `digital_factory`.
 ---
-**Clifford Ray Hackett** | PayPal (`https://www.paypal.com/paypalme/YOUR_HANDLE/9`) & Signal MobileCoin (`Iknowme.08`) | `671-IKNOWME` (`671-456-6963`)
-Storefront: https://ram133.github.io/digital_factory/ | Directory: https://ram133.github.io/getpay/
+
+## Start Here (Free)
+
+| Resource | What you get | Link |
+|----------|--------------|------|
+| **Start Here** | Free tools, newsletter, starters | [start-here](https://github.com/ram133/start-here) |
+| **NEWS** | Free daily AI newsletter (auto 6 AM ChST) | [NEWS](https://github.com/ram133/NEWS) · [Live](https://ram133.github.io/NEWS/) |
+| **Affiliates27bot** | Open-source Telegram affiliate/referral bot | [Affiliates27bot](https://github.com/ram133/Affiliates27bot) · [Bot](https://t.me/Affiliates27bot) |
+| **Flex AI** | Personal AI leverage system | [flex-ai](https://github.com/ram133/flex-ai) |
+| **GROK** | Personal AI Agent Toolkit | [GROK](https://github.com/ram133/GROK) · [Live](https://ram133.github.io/GROK/) |
+| **Cross-Post Automation** | Post once → publish everywhere (free) | [cross-post-automation](https://github.com/ram133/cross-post-automation) |
+| **Product Kit** | Starter kit for monetization-ready digital products | [product-kit](https://github.com/ram133/product-kit) |
+| **Micro SaaS Kit** | Launch a paid product in days | [micro-saas-kit](https://github.com/ram133/micro-saas-kit) |
+| **Template Store** | Digital templates ready to sell | [template-store](https://github.com/ram133/template-store) |
+| **Automation** | Reusable free GitHub Actions & patterns | [automation](https://github.com/ram133/automation) |
+
+**Star the repos that help you.** Stars and Watchers are the free growth engine.
+
+---
+
+## Flagship Free Monetization Paths
+
+### 1. Affiliates27bot (highest immediate cash potential)
+Open-source Telegram bot with full referral program, points, leaderboard, and deals catalog.
+- Get your personal referral link
+- Share free → earn points / commissions
+- [Live bot](https://t.me/Affiliates27bot) · [Repo](https://github.com/ram133/Affiliates27bot)
+
+### 2. Free AI Newsletter (NEWS)
+Daily high-signal AI updates. Forever free.
+- One-click free subscription: [Watch the repo](https://github.com/ram133/NEWS/subscription)
+- Soft path to services and digital packs
+
+### 3. Personal AI Systems (Flex AI + GROK)
+Turn AI into a daily leverage engine that creates content, distributes it, and converts attention.
+
+### 4. Digital Product Kits
+- product-kit, micro-saas-kit, template-store, prompt-pack
+- Build once → sell forever (or give free + upsell)
+
+### 5. GitHub Sponsors + Live Sessions
+- [Sponsor](https://github.com/sponsors/ram133)
+- Live 1-on-1: $1/minute AI automation, agents, prompt engineering → [services](https://github.com/ram133/services)
+
+---
+
+## How the Free → Paid Engine Works
+
+1. **Attract** with free, useful tools and content (NEWS, bots, kits, automation)
+2. **Convert** attention via affiliates, referral links, and clear CTAs
+3. **Monetize** through affiliates, Sponsors, digital packs, and $1/min sessions
+4. **Compound** by shipping daily on free infrastructure and cross-posting
+
+All infrastructure is free. No paid APIs, no paid hosting, no paid ads required.
+
+---
+
+## Growth Playbook (Free Only)
+
+See the full free playbook: **[GROWTH_PLAYBOOK.md](GROWTH_PLAYBOOK.md)** (coming in this repo).
+
+Quick wins you can do today:
+- Star + Watch the flagship repos above
+- Share Affiliates27bot referral links in free communities
+- Submit useful projects to relevant awesome lists
+- Post high-signal free content daily via cross-post-automation
+- Keep GitHub Actions running (daily ChST timestamps already active)
+
+---
+
+## Contact & Support
+
+| Method | Details |
+|--------|---------|
+| **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
+| **Email** | 3659745@gmail.com · crh2123@icloud.com |
+| **Website** | [ray.services](https://www.ray.services) |
+| **PayPal** | crh2123@icloud.com |
+| **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
+| **Live 1-on-1** | $1/minute — AI automation, agents, prompt engineering |
+
+All payments go directly to Ray.
+
+---
+
+**Philosophy**  
+Local-first and free-forever cores. Clear commercial path. Built in public with Grok. No vaporware. Every product has a working landing page.
+
+**Star the repos you care about.** Shipping continuously on free infrastructure only.
