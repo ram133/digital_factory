@@ -1,40 +1,60 @@
 # Monetization Playbook — Digital Factory
 
-Strict free-resources-only system for turning the ecosystem into revenue.
+Strict free-resources-only system.  
+**Payment policy (non-negotiable):** The only payment method listed anywhere is PayPal email + phone number. No payment buttons, no other processors, no checkout flows.
+
+**PayPal:** crh2123@icloud.com  
+**Phone / Signal:** +1 (671) 685-9138 · +1 (671) 456-6963
+
+---
 
 ## Current active paths
 
-1. **GitHub Sponsors**  
-   Enabled via FUNDING.yml. Promote on every README and the hub.  
-   Suggested tiers: $5 (supporter), $25 (priority), $100+ (custom work / early features).
+1. **Autonomous digital products** (live)
+   - `product_innovator.py` + daily GitHub Action steadily adds new products and categories.
+   - Catalog: [index.html](index.html) · report: [daily_report.json](daily_report.json)
+   - Every product page lists only the PayPal email and phone above.
 
-2. **$1 / minute live sessions**  
-   Highest conversion for complex or custom work. Marketed on profile, services, and every major product.
+2. **GitHub Sponsors**  
+   Enabled via FUNDING.yml on flagships. Soft CTA on READMEs and hub.
 
-3. **Productized service packages**  
-   Fixed or semi-fixed outcomes listed in SERVICES.md. These convert better than pure hourly for many buyers.
+3. **$1 / minute live sessions**  
+   Marketed on profile, services, and major products. Contact via phone/Signal or email.
 
-4. **Digital product sales**  
-   Templates, data (census), prompt packs, micro-tools. Deliver via free PayPal IPN patterns + GitHub Pages landing pages.
+4. **Affiliates27bot**  
+   Free referral / affiliate engine for additional cash flow.
 
-5. **Affiliate & referral**  
-   Place relevant free-tier or affiliate links inside READMEs and the hub where natural.
+5. **Productized service packages**  
+   Listed in SERVICES.md. Same contact + PayPal details.
 
-## Visibility multipliers (do these continuously)
+---
 
-- Keep daily activity (already automated via Actions).
-- Excellent READMEs with one-line value prop + clear demo + CTA.
-- Consistent topics across repos.
-- Cross-link every product back to the Digital Factory hub and Sponsors.
+## How products are added (automated)
+
+- Free GitHub Action runs daily (~7 AM ChST).
+- Generates new product pages under `/products/`.
+- Rotates and expands categories (PWA Tool, AI Workflow, Prompt Pack, Automation Kit, Guam Resource, etc.).
+- Updates the public catalog and `catalog.json`.
+- Zero paid APIs or services.
+
+---
+
+## Visibility multipliers (continuous)
+
+- Daily activity Actions (already running).
+- Clear READMEs with value prop + CTA.
+- Cross-link every product back to the hub and Sponsors.
 - Profile README as the main funnel.
-- Open public Service Request and Sponsorship issue templates so people can act without friction.
+- Affiliates27bot + NEWS for distribution.
 
-## Next highest-leverage actions
+---
 
-- Enable / complete GitHub Sponsors profile if not fully live.
-- Add real PayPal.me or payment links where placeholders remain.
-- Generate 1–2 high-quality “case study” style product pages (even if self-use).
-- Weekly: pick one product, improve its README + demo, and mention it in content.
-- Use the existing daily content habit to drive traffic back to the hub and Sponsors.
+## Rules
 
-Everything above runs on free GitHub infrastructure only.
+- Free infrastructure only (GitHub, Pages, Actions).
+- Payment = PayPal email + phone number **only**. Never any other process.
+- Help people first; monetization follows attention and trust.
+
+---
+
+Built and maintained with free tools only · Guam · ChST
