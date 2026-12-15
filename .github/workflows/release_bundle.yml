@@ -1,0 +1,24 @@
+# https://github.com/ram133
+name: Auto Package Digital Bundle
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip Digital Products
+        run: zip -r digital_factory_bundle.zip . -x "*.git*"
+      - name: Publish Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: bundle-${{ github.run_number }}
+          name: digital_factory Digital Bundle v${{ github.run_number }}
+          body: |
+            Free & Pro Digital Products by Clifford Ray Hackett.
+            Pro Unlock & Support: https://www.paypal.com/paypalme/crh2509 | Signal MobileCoin: Iknowme.08
+          files: digital_factory_bundle.zip
