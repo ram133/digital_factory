@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit &amp; Focus Timer</title>
+</head>
+<body>
+  <main>
+    <h1>Habit &amp; Focus Timer</h1>
+    <label>Minutes: <input id="minsInput" type="number" min="1" max="240" value="25" /></label>
+    <button type="button" onclick="startTimer()">Start</button>
+    <button type="button" onclick="stopTimer()">Stop</button>
+    <h2 id="display">25:00</h2>
+    <ul id="logList"></ul>
+    <p>Pro bundle &amp; support: <a href="https://www.paypal.com/paypalme/crh2509">PayPal</a> | Signal MobileCoin: Iknowme.08</p>
+  </main>
+  <footer>Clifford Ray Hackett | crh2509@icloud.com | 671-IKNOWME</footer>
+  <script>
+    let intervalId = null;
+    let remaining = 25 * 60;
+    function renderTime() {
+      const m = String(Math.floor(remaining / 60)).padStart(2, '0');
+      const s = String(remaining % 60).padStart(2, '0');
+      document.getElementById('display').textContent = `${m}:${s}`;
+    }
+    function renderLogs() {
+      const logs = JSON.parse(localStorage.getItem('ray_focus_logs') || '[]');
+      document.getElementById('logList').innerHTML = logs.map(x => `<li>${x}</li>`).join('');
+    }
+    function startTimer() {
+      clearInterval(intervalId);
+      const mins = parseInt(document.getElementById('minsInput').value, 10) || 25;
+      remaining = mins * 60;
+      renderTime();
+      intervalId = setInterval(() => {
+        remaining -= 1;
+        renderTime();
+        if (remaining <= 0) {
+          clearInterval(intervalId);
+          const logs = JSON.parse(localStorage.getItem('ray_focus_logs') || '[]');
+          logs.unshift(`${new Date().toLocaleString()} - Completed ${mins}m session`);
+          localStorage.setItem('ray_focus_logs', JSON.stringify(logs.slice(0, 20)));
+          renderLogs();
+        }
+      }, 1000);
+    }
+    function stopTimer() {
+      clearInterval(intervalId);
+    }
+    renderTime();
+    renderLogs();
+  </script>
+</body>
+</html>
