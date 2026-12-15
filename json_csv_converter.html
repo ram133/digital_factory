@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JSON to CSV Converter</title>
+</head>
+<body>
+  <main>
+    <h1>JSON Array to CSV Converter</h1>
+    <textarea id="jsonInput" rows="10" cols="60" placeholder='[{"name":"Ray","role":"Builder"}]'></textarea>
+    <div>
+      <button type="button" onclick="convertJson()">Convert to CSV</button>
+    </div>
+    <textarea id="csvOutput" rows="10" cols="60" readonly></textarea>
+    <p>Pro bundle &amp; support: <a href="https://www.paypal.com/paypalme/crh2509">PayPal</a> | Signal MobileCoin: Iknowme.08</p>
+  </main>
+  <footer>Clifford Ray Hackett | crh2509@icloud.com | 671-IKNOWME</footer>
+  <script>
+    function convertJson() {
+      try {
+        const data = JSON.parse(document.getElementById('jsonInput').value);
+        if (!Array.isArray(data) || data.length === 0) {
+          document.getElementById('csvOutput').value = 'Provide a non-empty JSON array of objects.';
+          return;
+        }
+        const headers = [...new Set(data.flatMap(Object.keys))];
+        const lines = [headers.join(',')];
+        for (const row of data) {
+          lines.push(headers.map(h => JSON.stringify(row[h] ?? '')).join(','));
+        }
+        document.getElementById('csvOutput').value = lines.join('\n');
+      } catch (err) {
+        document.getElementById('csvOutput').value = 'Invalid JSON: ' + err.message;
+      }
+    }
+  </script>
+</body>
+</html>

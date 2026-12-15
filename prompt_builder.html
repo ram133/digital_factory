@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Automation Prompt Builder</title>
+</head>
+<body>
+  <main>
+    <h1>Automation Prompt Builder</h1>
+    <label>Goal: <input id="goalInput" type="text" size="50" placeholder="Automate daily repo spotlight" /></label><br><br>
+    <label>Stack: <input id="stackInput" type="text" size="50" placeholder="GitHub Actions, Cloudflare Workers, Google Sheets" /></label><br><br>
+    <label>Output Format: <input id="formatInput" type="text" size="50" placeholder="Copy-paste script + step-by-step instructions" /></label><br><br>
+    <button type="button" onclick="buildPrompt()">Generate Prompt</button><br><br>
+    <textarea id="promptOutput" rows="8" cols="60" readonly></textarea>
+    <p>Pro bundle &amp; support: <a href="https://www.paypal.com/paypalme/crh2509">PayPal</a> | Signal MobileCoin: Iknowme.08</p>
+  </main>
+  <footer>Clifford Ray Hackett | crh2509@icloud.com | 671-IKNOWME</footer>
+  <script>
+    function buildPrompt() {
+      const goal = document.getElementById('goalInput').value.trim() || 'Build a zero-cost automation workflow';
+      const stack = document.getElementById('stackInput').value.trim() || 'Free-tier tools only';
+      const fmt = document.getElementById('formatInput').value.trim() || 'Concise actionable steps';
+      document.getElementById('promptOutput').value =
+        `Objective: ${goal}\nConstraints: Free-tier and open-source tools only; no paid subscriptions.\nPreferred Stack: ${stack}\nDeliverable Format: ${fmt}`;
+    }
+  </script>
+</body>
+</html>
