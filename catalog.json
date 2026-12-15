@@ -1,6 +1,57 @@
 {
-"last_updated": "2026-10-15T23:55:13.719850+00:00",
-"status": "active",
-"repos": 69,
-"optimized": true
+  "last_updated": "2026-12-15T15:18:59.431362",
+  "payment": {
+    "paypal": "crh2123@icloud.com",
+    "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+  },
+  "categories": [
+    "PWA Tool",
+    "Guam Resource",
+    "AI Workflow",
+    "Prompt Pack",
+    "Automation Kit",
+    "Digital Template",
+    "Micro SaaS Starter",
+    "Content System",
+    "Agent Toolkit",
+    "Local Business Asset"
+  ],
+  "latest_products": [
+    {
+      "title": "PWA Tool: Niche Landing Page Kit",
+      "category": "PWA Tool",
+      "topic": "Niche Landing Page Kit",
+      "price": "$27.00",
+      "file": "products/asset_1_20261215.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Guam Resource: SEO Content Brief Generator",
+      "category": "Guam Resource",
+      "topic": "SEO Content Brief Generator",
+      "price": "$9.00",
+      "file": "products/asset_2_20261215.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "AI Workflow: Guam Tourism Mini Guide",
+      "category": "AI Workflow",
+      "topic": "Guam Tourism Mini Guide",
+      "price": "$27.00",
+      "file": "products/asset_3_20261215.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    }
+  ]
 }
