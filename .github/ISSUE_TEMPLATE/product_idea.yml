@@ -1,0 +1,46 @@
+name: Product Idea
+description: Suggest a new free digital product or kit for the factory
+title: "[Product] "
+labels: ["product", "idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a new free (or free-core) digital product, kit, template, or tool that fits the Digital Factory ecosystem.
+        All suggestions must respect the free-only prime directive.
+  - type: input
+    id: name
+    attributes:
+      label: Product Name
+      placeholder: e.g. Free Prompt Pack for Agents
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - AI / Agents
+        - Automation
+        - Monetization
+        - Templates
+        - Education
+        - Guam / Local
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description & Why it helps
+      placeholder: What problem does it solve? Who is it for?
+    validations:
+      required: true
+  - type: textarea
+    id: free_path
+    attributes:
+      label: Free path
+      description: How does this stay free-core while allowing optional monetization?
+      placeholder: Free core + optional paid packs / Sponsors / services
+    validations:
+      required: true
