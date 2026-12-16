@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T15:18:59.431190",
+  "timestamp": "2026-12-16T09:27:41.473491",
   "payment_policy": "PayPal email + phone number only. No other processors.",
   "paypal": "crh2123@icloud.com",
   "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963",
@@ -17,11 +17,11 @@
   ],
   "products": [
     {
-      "title": "PWA Tool: Niche Landing Page Kit",
+      "title": "PWA Tool: Free-to-Paid Funnel Template",
       "category": "PWA Tool",
-      "topic": "Niche Landing Page Kit",
+      "topic": "Free-to-Paid Funnel Template",
       "price": "$27.00",
-      "file": "products/asset_1_20261215.html",
+      "file": "products/asset_1_20261216.html",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2123@icloud.com",
@@ -29,23 +29,23 @@
       }
     },
     {
-      "title": "Guam Resource: SEO Content Brief Generator",
-      "category": "Guam Resource",
-      "topic": "SEO Content Brief Generator",
-      "price": "$9.00",
-      "file": "products/asset_2_20261215.html",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "AI Workflow: Guam Tourism Mini Guide",
-      "category": "AI Workflow",
+      "title": "Agent Toolkit: Guam Tourism Mini Guide",
+      "category": "Agent Toolkit",
       "topic": "Guam Tourism Mini Guide",
       "price": "$27.00",
-      "file": "products/asset_3_20261215.html",
+      "file": "products/asset_2_20261216.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "AI Workflow: Lead Magnet Generator",
+      "category": "AI Workflow",
+      "topic": "Lead Magnet Generator",
+      "price": "$39.00",
+      "file": "products/asset_3_20261216.html",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2123@icloud.com",
