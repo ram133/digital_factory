@@ -4,13 +4,13 @@
 
 This playbook turns the Digital Factory ecosystem into a compounding free growth + free monetization system.
 
-**Last updated:** 2026-12-16 (ChST) — Enterprise free trial active
+**Last updated:** 2026-12-16 (ChST) — Enterprise free trial active (**acme9**)
 
 ---
 
-## Enterprise Free Trial Leverage (Active Now)
+## Enterprise Free Trial Leverage (Active Now — acme9)
 
-You started the free GitHub Enterprise trial today. Use every extra minute, security feature, and capacity for free automation only:
+You started the free GitHub Enterprise trial today (enterprise name: **acme9**). Use every extra minute, security feature, and capacity for free automation only:
 
 - Expanded Daily Free Growth Engine (more flagships tracked)
 - New `enterprise-leverage.yml` master status workflow
@@ -44,7 +44,7 @@ Also running: **Enterprise Free Leverage** workflow (~7 AM ChST) for trial statu
 4. **Monetize only free paths** — affiliates, GitHub Sponsors, digital packs, $1/min sessions.
 5. **Ship daily** — keep the free GitHub Actions (ChST timestamps + growth engine) running.
 6. **Focus** — push the 6–8 flagship repos hard; treat the rest as supporting assets.
-7. **Exploit free Enterprise capacity** while it lasts for volume and security posture.
+7. **Exploit free Enterprise capacity (acme9)** while it lasts for volume and security posture.
 
 ---
 
@@ -70,13 +70,15 @@ Live numbers → [GROWTH_STATUS.md](GROWTH_STATUS.md)
 - [x] FUNDING.yml enhanced on key flagships (GitHub Sponsors button active)
 - [x] Daily Free Growth Engine Action live and expanded
 - [x] GROWTH_STATUS.md public dashboard
-- [x] Enterprise leverage workflow created
-- [x] Dependabot + CodeQL started on digital_factory, Affiliates27bot, flex-ai
+- [x] Enterprise leverage workflow created (acme9 recorded)
+- [x] Dependabot + CodeQL on major flagships
+- [x] Issue templates + config links on top repos
+- [x] SAMPLE_DEALS refreshed
+- [x] Contact consistency (crh2509@icloud.com) across key files
 - [ ] Pin the top 6–8 flagships on profile
 - [ ] Add 6–10 accurate topics to every flagship
 - [ ] Soft-ask for Stars + Watch in every NEWS issue
 - [ ] Keep SAMPLE_DEALS.md and bot deals fresh
-- [ ] Roll CodeQL / Dependabot to remaining flagships
 
 ---
 
@@ -157,7 +159,7 @@ Never buy stars, never use paid promotion, never violate platform rules.
 
 ---
 
-## 30-Day Free Sprint (Enterprise Window)
+## 30-Day Free Sprint (Enterprise Window — acme9)
 
 **Week 1** — Pin flagships + topics + Dependabot/CodeQL roll-out + confirm Sponsors  
 **Week 2** — Grow Affiliates27bot deals + push NEWS Watch + product packaging volume  
@@ -173,7 +175,7 @@ Never buy stars, never use paid promotion, never violate platform rules.
 - Keep the free cores excellent so the paid paths feel natural
 - Ship in public
 - Help people first; monetization follows attention and trust
-- Burn the free Enterprise capacity on useful automation and security, not waste
+- Burn the free Enterprise capacity (acme9) on useful automation and security, not waste
 
 ---
 
