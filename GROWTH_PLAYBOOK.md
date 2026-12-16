@@ -4,24 +4,35 @@
 
 This playbook turns the Digital Factory ecosystem into a compounding free growth + free monetization system.
 
-**Last updated:** 2026-12-15 (ChST)
+**Last updated:** 2026-12-16 (ChST) — Enterprise free trial active
+
+---
+
+## Enterprise Free Trial Leverage (Active Now)
+
+You started the free GitHub Enterprise trial today. Use every extra minute, security feature, and capacity for free automation only:
+
+- Expanded Daily Free Growth Engine (more flagships tracked)
+- New `enterprise-leverage.yml` master status workflow
+- Dependabot + CodeQL enabled on key flagships
+- Higher Actions volume available for daily product packaging, health, and growth jobs
+- Keep all workflows free-only; never introduce paid runners or services
+
+When the trial ends, the free public-repo features (CodeQL on public, Dependabot, standard Actions) remain useful. Maximize volume while capacity is high.
 
 ---
 
 ## Daily Free Growth Engine (Live)
 
-A free GitHub Action now runs **every morning at ~6:00 AM ChST**:
+A free GitHub Action runs **every morning at ~6:00 AM ChST**:
 
 - File: [`.github/workflows/daily-growth.yml`](.github/workflows/daily-growth.yml)
 - Output: [`GROWTH_STATUS.md`](GROWTH_STATUS.md) (public, auto-updated)
-- What it does:
-  - Pulls current stars / forks / watchers / open issues for the 8 flagship repos
-  - Writes a clean public status table
-  - Surfaces the free monetization levers (Affiliates27bot, Sponsors, $1/min sessions, NEWS)
-  - Keeps soft CTAs visible every day
-  - Uses only free GitHub API + free Actions (no paid services)
+- Expanded flagships now include: Affiliates27bot, NEWS, GROK, flex-ai, digital_factory, start-here, cross-post-automation, ethical-hacking-classes, services, automation, raygift, max-git-system
 
-You can also trigger it manually: **Actions → Daily Free Growth Engine → Run workflow**.
+Trigger manually anytime: **Actions → Daily Free Growth Engine → Run workflow**.
+
+Also running: **Enterprise Free Leverage** workflow (~7 AM ChST) for trial status logging.
 
 ---
 
@@ -33,6 +44,7 @@ You can also trigger it manually: **Actions → Daily Free Growth Engine → Run
 4. **Monetize only free paths** — affiliates, GitHub Sponsors, digital packs, $1/min sessions.
 5. **Ship daily** — keep the free GitHub Actions (ChST timestamps + growth engine) running.
 6. **Focus** — push the 6–8 flagship repos hard; treat the rest as supporting assets.
+7. **Exploit free Enterprise capacity** while it lasts for volume and security posture.
 
 ---
 
@@ -45,22 +57,26 @@ You can also trigger it manually: **Actions → Daily Free Growth Engine → Run
 | 3 | [flex-ai](https://github.com/ram133/flex-ai) + [GROK](https://github.com/ram133/GROK) | AI agent attention + product upsell |
 | 4 | [digital_factory](https://github.com/ram133/digital_factory) + [start-here](https://github.com/ram133/start-here) | Hub / funnel |
 | 5 | [cross-post-automation](https://github.com/ram133/cross-post-automation) | Distribution leverage |
-| 6 | product-kit / micro-saas-kit / template-store | Digital product sales |
+| 6 | product-kit / micro-saas-kit / template-store / raygift | Digital product sales |
 | 7 | [ethical-hacking-classes](https://github.com/ram133/ethical-hacking-classes) | Niche authority + services |
+| 8 | services + automation | Conversion + reusable systems |
 
 Live numbers → [GROWTH_STATUS.md](GROWTH_STATUS.md)
 
 ---
 
-## Immediate Actions Completed / Ready
+## Immediate Actions Completed / In Progress
 
 - [x] FUNDING.yml enhanced on key flagships (GitHub Sponsors button active)
-- [x] Daily Free Growth Engine Action live (morning ChST)
-- [x] GROWTH_STATUS.md public dashboard created
+- [x] Daily Free Growth Engine Action live and expanded
+- [x] GROWTH_STATUS.md public dashboard
+- [x] Enterprise leverage workflow created
+- [x] Dependabot + CodeQL started on digital_factory, Affiliates27bot, flex-ai
 - [ ] Pin the top 6–8 flagships on profile
 - [ ] Add 6–10 accurate topics to every flagship
 - [ ] Soft-ask for Stars + Watch in every NEWS issue
-- [ ] Add fresh free/affiliate deals inside Affiliates27bot
+- [ ] Keep SAMPLE_DEALS.md and bot deals fresh
+- [ ] Roll CodeQL / Dependabot to remaining flagships
 
 ---
 
@@ -72,7 +88,7 @@ Live numbers → [GROWTH_STATUS.md](GROWTH_STATUS.md)
 4. **Convert** attention into affiliates, Sponsors, or $1/min sessions.
 5. **Compound** by updating READMEs, adding topics, fixing quickstarts, and shipping small improvements.
 
-The morning Action keeps the public status and CTAs fresh automatically.
+The morning Actions keep the public status and CTAs fresh automatically.
 
 ---
 
@@ -95,7 +111,7 @@ The morning Action keeps the public status and CTAs fresh automatically.
 
 ### 1. Affiliates27bot (highest priority cash engine)
 - Grow the bot user base organically
-- Add high-converting free/affiliate deals regularly
+- Add high-converting free/affiliate deals regularly (see SAMPLE_DEALS.md)
 - Encourage users to share their referral links
 - Public leaderboard and redemption keep engagement high
 - All infrastructure free (Telegram + SQLite + GitHub Pages)
@@ -106,7 +122,7 @@ The morning Action keeps the public status and CTAs fresh automatically.
 
 ### 3. Digital Packs & Kits
 - Keep cores free
-- Offer optional paid packs via free payment methods (PayPal, etc.)
+- Offer optional paid packs via free payment methods (PayPal only)
 
 ### 4. Live Sessions ($1/min)
 - Soft CTA from NEWS, flex-ai, GROK, and digital_factory
@@ -137,15 +153,16 @@ Never buy stars, never use paid promotion, never violate platform rules.
 - GitHub traffic insights (14-day window)
 - Referral stats inside Affiliates27bot
 - Sponsor activity
+- Enterprise leverage log: [ENTERPRISE_LEVERAGE.md](ENTERPRISE_LEVERAGE.md)
 
 ---
 
-## 30-Day Free Sprint
+## 30-Day Free Sprint (Enterprise Window)
 
-**Week 1** — Pin flagships + add topics + confirm Sponsors buttons  
-**Week 2** — Grow Affiliates27bot deals + push NEWS Watch  
-**Week 3** — Ship one visible improvement to flex-ai / GROK and cross-post it  
-**Week 4** — Awesome-list submissions + focused organic content push
+**Week 1** — Pin flagships + topics + Dependabot/CodeQL roll-out + confirm Sponsors  
+**Week 2** — Grow Affiliates27bot deals + push NEWS Watch + product packaging volume  
+**Week 3** — Ship visible improvements to flex-ai / GROK / ethical-hacking-classes and cross-post  
+**Week 4** — Awesome-list submissions + focused organic content push + trial capacity wind-down plan
 
 ---
 
@@ -156,6 +173,7 @@ Never buy stars, never use paid promotion, never violate platform rules.
 - Keep the free cores excellent so the paid paths feel natural
 - Ship in public
 - Help people first; monetization follows attention and trust
+- Burn the free Enterprise capacity on useful automation and security, not waste
 
 ---
 
