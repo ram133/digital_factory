@@ -3,9 +3,9 @@
 **Prime directive:** Free resources only. No paid services, APIs, hosting, or ads.
 
 Auto-updated every morning (ChST) by free GitHub Actions.
-**Enterprise free trial active** — using extra capacity for expanded tracking and automation.
+**Enterprise free trial active (acme9)** — using extra capacity for expanded tracking and automation.
 
-**Last run:** 2026-12-16 13:45 ChST (2026-12-16 03:45 UTC)
+**Last run:** 2026-12-16 13:54 ChST (2026-12-16 03:54 UTC)
 
 ---
 
@@ -45,11 +45,10 @@ Auto-updated every morning (ChST) by free GitHub Actions.
 ## Free Popularity + Enterprise Leverage Actions
 
 - [ ] Pin the top 6–8 flagships on the profile
-- [ ] Add 6–10 accurate topics to every flagship
+- [ ] Add 6–10 accurate topics to every flagship (see TOPICS.md)
 - [ ] Soft-ask for ⭐ and Watch in every NEWS issue
 - [ ] Add fresh free/affiliate deals inside Affiliates27bot
 - [ ] Share one high-signal free post (X / Reddit / Dev.to) linking a flagship
-- [ ] Enable Dependabot + CodeQL on flagships (Enterprise Advanced Security helps)
 - [ ] Keep daily Actions healthy while trial minutes are high
 
 ---
@@ -59,7 +58,7 @@ Auto-updated every morning (ChST) by free GitHub Actions.
 - Stay 100% free infrastructure
 - Never pay for stars, traffic, or tools that have free alternatives
 - Help people first; monetization follows attention and trust
-- Maximize free Enterprise trial capacity for automation volume
+- Maximize free Enterprise trial (acme9) capacity for automation volume
 
 ---
 
