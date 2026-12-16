@@ -6,6 +6,8 @@ Topics power search, topic pages, and make repos easier to find.
 Do this manually (Settings → Topics, or the topics field on the repo page).  
 Aim for 6–10 relevant topics per flagship.
 
+**Enterprise trial note:** Do this now while you are actively optimizing the ecosystem.
+
 ---
 
 ## Suggested topics by repo
@@ -34,6 +36,18 @@ Aim for 6–10 relevant topics per flagship.
 ### ethical-hacking-classes
 `ethical-hacking` `cybersecurity` `education` `open-source` `free` `learning` `pentesting` `security` `curriculum` `github-pages`
 
+### services
+`ai-services` `prompt-engineering` `automation` `agents` `open-source` `free` `consulting` `live-sessions` `github` `monetization`
+
+### automation
+`github-actions` `automation` `workflows` `open-source` `free` `devops` `ci-cd` `scripts` `python` `reusable`
+
+### raygift
+`web-app` `pwa` `mini-app` `html` `open-source` `free` `javascript` `github-pages` `gift` `frontend`
+
+### max-git-system
+`github` `automation` `orchestrator` `typescript` `open-source` `free` `self-maintaining` `developer-tools` `workflow` `ai`
+
 ---
 
 ## How to add topics (30 seconds per repo)
@@ -44,6 +58,8 @@ Aim for 6–10 relevant topics per flagship.
 4. Save
 
 This is completely free and improves long-term discoverability.
+
+Also **pin the top 6–8 flagships** on your profile for maximum free visibility.
 
 ---
 
