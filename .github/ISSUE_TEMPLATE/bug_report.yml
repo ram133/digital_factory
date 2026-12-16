@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a problem with a free product or page
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the free Digital Factory products.
+  - type: input
+    id: product
+    attributes:
+      label: Product or page
+      placeholder: e.g. digital_factory index / specific product name
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      placeholder: Steps to reproduce + expected vs actual
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Low
+        - Medium
+        - High (blocks usage)
+    validations:
+      required: true
