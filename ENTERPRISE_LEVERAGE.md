@@ -2,11 +2,9 @@
 
 **Prime directive:** Free resources only.
 
-**Enterprise name / slug:** `acme9`
-
 This workflow runs while the free Enterprise trial is active to push maximum free automation volume, security posture, and growth signals across the ecosystem.
 
-**Last run:** 2026-12-16 13:53 ChST
+**Last run:** 2026-12-16 13:55 ChST (2026-12-16 03:55 UTC)
 
 ---
 
@@ -14,7 +12,7 @@ This workflow runs while the free Enterprise trial is active to push maximum fre
 
 - Higher Actions minutes & concurrency
 - Advanced Security features (code scanning, secret scanning, Dependabot)
-- Better rulesets / consistency tools (enterprise API for acme9 not yet accessible — 404)
+- Better rulesets / consistency tools
 - Extra capacity for daily growth, product, and cross-promotion workflows
 
 ---
@@ -26,20 +24,18 @@ This workflow runs while the free Enterprise trial is active to push maximum fre
 - Affiliates27bot (primary free cash engine)
 - NEWS distribution
 - Product catalog automation in this repo
-- Sponsors + $1/min sessions soft CTAs
-- Issue templates + FUNDING.yml on major flagships
+- Sponsors + /min sessions soft CTAs
 
 ---
 
 ## Recommended manual actions while trial is live
 
 1. Pin top 6–8 flagships on profile
-2. Add missing topics (6–10 accurate ones) to every flagship — see TOPICS.md
-3. Soft-ask for Stars + Watch in every NEWS issue
+2. Enable Dependabot + CodeQL alerts on all public flagships
+3. Add missing topics (6–10 accurate ones) to every flagship
 4. Keep SAMPLE_DEALS.md and bot deals fresh
 5. Trigger growth engine + this workflow after major ships
 6. Use extra minutes to run heavier free content / packaging Actions
-7. When enterprise API for acme9 becomes available, apply org/enterprise rulesets and custom properties
 
 ---
 
