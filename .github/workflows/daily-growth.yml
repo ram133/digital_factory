@@ -1,6 +1,7 @@
 name: Daily Free Growth Engine
 
 # Runs every morning ChST (Guam time) — free infrastructure only
+# Leverages GitHub Enterprise free trial capacity for heavier free automation
 # 6:00 AM ChST = 20:00 UTC previous day
 on:
   schedule:
@@ -17,13 +18,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate daily growth status (free only)
+      - name: Generate daily growth status (free only + Enterprise capacity)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
 
-          # Flagship repos to track (highest leverage)
+          # Expanded flagship list — highest leverage for automation, products, monetization, popularity
           REPOS=(
             "ram133/Affiliates27bot"
             "ram133/NEWS"
@@ -33,6 +34,10 @@ jobs:
             "ram133/start-here"
             "ram133/cross-post-automation"
             "ram133/ethical-hacking-classes"
+            "ram133/services"
+            "ram133/automation"
+            "ram133/raygift"
+            "ram133/max-git-system"
           )
 
           DATE_CHST=$(TZ=Pacific/Guam date +"%Y-%m-%d %H:%M ChST")
@@ -44,6 +49,7 @@ jobs:
           **Prime directive:** Free resources only. No paid services, APIs, hosting, or ads.
 
           Auto-updated every morning (ChST) by free GitHub Actions.
+          **Enterprise free trial active** — using extra capacity for expanded tracking and automation.
 
           **Last run:** ${DATE_CHST} (${DATE_UTC})
 
@@ -59,7 +65,6 @@ jobs:
             OWNER=$(echo "$FULL" | cut -d/ -f1)
             REPO=$(echo "$FULL" | cut -d/ -f2)
 
-            # Free public API via GITHUB_TOKEN (no extra cost)
             RESP=$(curl -s -H "Authorization: Bearer $GH_TOKEN" \
                          -H "Accept: application/vnd.github+json" \
                          "https://api.github.com/repos/${OWNER}/${REPO}")
@@ -90,13 +95,15 @@ jobs:
 
           ---
 
-          ## Free Popularity Actions (do these)
+          ## Free Popularity + Enterprise Leverage Actions
 
           - [ ] Pin the top 6–8 flagships on the profile
           - [ ] Add 6–10 accurate topics to every flagship
           - [ ] Soft-ask for ⭐ and Watch in every NEWS issue
           - [ ] Add fresh free/affiliate deals inside Affiliates27bot
           - [ ] Share one high-signal free post (X / Reddit / Dev.to) linking a flagship
+          - [ ] Enable Dependabot + CodeQL on flagships (Enterprise Advanced Security helps)
+          - [ ] Keep daily Actions healthy while trial minutes are high
 
           ---
 
@@ -105,6 +112,7 @@ jobs:
           - Stay 100% free infrastructure
           - Never pay for stars, traffic, or tools that have free alternatives
           - Help people first; monetization follows attention and trust
+          - Maximize free Enterprise trial capacity for automation volume
 
           ---
 
@@ -113,7 +121,6 @@ jobs:
           Built and maintained with free tools only · Guam · ChST
           EOF
 
-          # Also bump the simple activity timestamp
           mkdir -p .github
           echo "Last growth run: ${DATE_UTC}" > .github/last-growth.txt
 
@@ -122,5 +129,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add GROWTH_STATUS.md .github/last-growth.txt
-          git commit -m "chore: daily free growth status $(date -u +%Y-%m-%d)" || echo "No changes to commit"
+          git commit -m "chore: daily free growth status $(date -u +%Y-%m-%d) [Enterprise leverage]" || echo "No changes to commit"
           git push
