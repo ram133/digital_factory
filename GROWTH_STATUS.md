@@ -2,28 +2,29 @@
 
 **Prime directive:** Free resources only. No paid services, APIs, hosting, or ads.
 
-This file is auto-updated every morning (ChST) by the free GitHub Action `.github/workflows/daily-growth.yml`.
+Auto-updated every morning (ChST) by free GitHub Actions.
+**Enterprise free trial active** — using extra capacity for expanded tracking and automation.
 
-**Next automatic run:** ~6:00 AM ChST
-
-You can also trigger it manually: Actions → Daily Free Growth Engine → Run workflow.
+**Last run:** 2026-12-16 13:38 ChST (2026-12-16 03:38 UTC)
 
 ---
 
 ## Flagship Snapshot
 
-(Will be populated on the first scheduled or manual run.)
-
 | Repo | Stars | Forks | Watchers | Open Issues | Link |
 |------|------:|------:|---------:|------------:|------|
-| **Affiliates27bot** | – | – | – | – | [repo](https://github.com/ram133/Affiliates27bot) |
-| **NEWS** | – | – | – | – | [repo](https://github.com/ram133/NEWS) |
-| **GROK** | – | – | – | – | [repo](https://github.com/ram133/GROK) |
-| **flex-ai** | – | – | – | – | [repo](https://github.com/ram133/flex-ai) |
-| **digital_factory** | – | – | – | – | [repo](https://github.com/ram133/digital_factory) |
-| **start-here** | – | – | – | – | [repo](https://github.com/ram133/start-here) |
-| **cross-post-automation** | – | – | – | – | [repo](https://github.com/ram133/cross-post-automation) |
-| **ethical-hacking-classes** | – | – | – | – | [repo](https://github.com/ram133/ethical-hacking-classes) |
+| **Affiliates27bot** | 1 | 0 | 0 | 3 | [repo](https://github.com/ram133/Affiliates27bot) |
+| **NEWS** | 1 | 0 | 2 | 49 | [repo](https://github.com/ram133/NEWS) |
+| **GROK** | 0 | 0 | 0 | 0 | [repo](https://github.com/ram133/GROK) |
+| **flex-ai** | 0 | 0 | 0 | 4 | [repo](https://github.com/ram133/flex-ai) |
+| **digital_factory** | 0 | 0 | 0 | 8 | [repo](https://github.com/ram133/digital_factory) |
+| **start-here** | 0 | 0 | 0 | 0 | [repo](https://github.com/ram133/start-here) |
+| **cross-post-automation** | 0 | 0 | 0 | 0 | [repo](https://github.com/ram133/cross-post-automation) |
+| **ethical-hacking-classes** | 0 | 0 | 0 | 0 | [repo](https://github.com/ram133/ethical-hacking-classes) |
+| **services** | 0 | 0 | 0 | 0 | [repo](https://github.com/ram133/services) |
+| **automation** | 0 | 0 | 0 | 0 | [repo](https://github.com/ram133/automation) |
+| **raygift** | 1 | 0 | 0 | 0 | [repo](https://github.com/ram133/raygift) |
+| **max-git-system** | 1 | 0 | 0 | 0 | [repo](https://github.com/ram133/max-git-system) |
 
 ---
 
@@ -41,13 +42,15 @@ You can also trigger it manually: Actions → Daily Free Growth Engine → Run w
 
 ---
 
-## Free Popularity Actions (do these)
+## Free Popularity + Enterprise Leverage Actions
 
 - [ ] Pin the top 6–8 flagships on the profile
 - [ ] Add 6–10 accurate topics to every flagship
 - [ ] Soft-ask for ⭐ and Watch in every NEWS issue
 - [ ] Add fresh free/affiliate deals inside Affiliates27bot
 - [ ] Share one high-signal free post (X / Reddit / Dev.to) linking a flagship
+- [ ] Enable Dependabot + CodeQL on flagships (Enterprise Advanced Security helps)
+- [ ] Keep daily Actions healthy while trial minutes are high
 
 ---
 
@@ -56,6 +59,7 @@ You can also trigger it manually: Actions → Daily Free Growth Engine → Run w
 - Stay 100% free infrastructure
 - Never pay for stars, traffic, or tools that have free alternatives
 - Help people first; monetization follows attention and trust
+- Maximize free Enterprise trial capacity for automation volume
 
 ---
 
