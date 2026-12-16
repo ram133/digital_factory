@@ -1,0 +1,35 @@
+name: Service Request
+description: Request a live $1/min session or productized work
+title: "[Service] "
+labels: ["service", "session"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Request a live session ($1/min) or productized work.
+        Prefer free contact methods listed on the repo.
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type of request
+      options:
+        - Live $1/min session
+        - Productized package
+        - Custom automation / agent
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to achieve?
+      placeholder: Brief description of the outcome you want
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred contact (Signal / email)
+      placeholder: Keep it free-friendly
+    validations:
+      required: true
