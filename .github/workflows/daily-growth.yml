@@ -1,12 +1,12 @@
 name: Daily Free Growth Engine
 
 # Runs every morning ChST (Guam time) — free infrastructure only
-# Leverages GitHub Enterprise free trial capacity for heavier free automation
+# Leverages GitHub Enterprise free trial (acme9) capacity for heavier free automation
 # 6:00 AM ChST = 20:00 UTC previous day
 on:
   schedule:
     - cron: '0 20 * * *'
-  workflow_dispatch:          # allow manual runs
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,6 +19,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
 
       - name: Generate daily growth status (free only + Enterprise capacity)
         env:
@@ -26,7 +27,6 @@ jobs:
         run: |
           set -e
 
-          # Expanded flagship list — highest leverage for automation, products, monetization, popularity
           REPOS=(
             "ram133/Affiliates27bot"
             "ram133/NEWS"
@@ -51,7 +51,7 @@ jobs:
           **Prime directive:** Free resources only. No paid services, APIs, hosting, or ads.
 
           Auto-updated every morning (ChST) by free GitHub Actions.
-          **Enterprise free trial active** — using extra capacity for expanded tracking and automation.
+          **Enterprise free trial active (acme9)** — using extra capacity for expanded tracking and automation.
 
           **Last run:** ${DATE_CHST} (${DATE_UTC})
 
@@ -100,11 +100,10 @@ jobs:
           ## Free Popularity + Enterprise Leverage Actions
 
           - [ ] Pin the top 6–8 flagships on the profile
-          - [ ] Add 6–10 accurate topics to every flagship
+          - [ ] Add 6–10 accurate topics to every flagship (see TOPICS.md)
           - [ ] Soft-ask for ⭐ and Watch in every NEWS issue
           - [ ] Add fresh free/affiliate deals inside Affiliates27bot
           - [ ] Share one high-signal free post (X / Reddit / Dev.to) linking a flagship
-          - [ ] Enable Dependabot + CodeQL on flagships (Enterprise Advanced Security helps)
           - [ ] Keep daily Actions healthy while trial minutes are high
 
           ---
@@ -114,7 +113,7 @@ jobs:
           - Stay 100% free infrastructure
           - Never pay for stars, traffic, or tools that have free alternatives
           - Help people first; monetization follows attention and trust
-          - Maximize free Enterprise trial capacity for automation volume
+          - Maximize free Enterprise trial (acme9) capacity for automation volume
 
           ---
 
@@ -130,10 +129,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
           git add GROWTH_STATUS.md .github/last-growth.txt || true
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "chore: daily free growth status $(date -u +%Y-%m-%d) [Enterprise leverage]"
-            git push || git push --force-with-lease
+            git commit -m "chore: daily free growth status $(date -u +%Y-%m-%d) [acme9]" || true
+            git push origin HEAD:main || git push --force-with-lease origin HEAD:main || echo "Push failed — will retry next run"
           fi
