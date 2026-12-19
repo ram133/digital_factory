@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T00:18:58.225456",
+  "timestamp": "2026-12-19T00:11:25.487754",
   "payment_policy": "PayPal email + phone number only. No other processors.",
   "paypal": "crh2123@icloud.com",
   "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963",
@@ -17,35 +17,35 @@
   ],
   "products": [
     {
-      "title": "PWA Tool: SEO Content Brief Generator",
-      "category": "PWA Tool",
-      "topic": "SEO Content Brief Generator",
+      "title": "Micro SaaS Starter: Quantum Mind Map",
+      "category": "Micro SaaS Starter",
+      "topic": "Quantum Mind Map",
+      "price": "$27.00",
+      "file": "products/asset_1_20261219.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Local Business Asset: Cross-Post Automation Pack",
+      "category": "Local Business Asset",
+      "topic": "Cross-Post Automation Pack",
+      "price": "$29.00",
+      "file": "products/asset_2_20261219.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "AI Workflow: Daily AI Signal Digest",
+      "category": "AI Workflow",
+      "topic": "Daily AI Signal Digest",
       "price": "$39.00",
-      "file": "products/asset_1_20261218.html",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "Agent Toolkit: Lead Magnet Generator",
-      "category": "Agent Toolkit",
-      "topic": "Lead Magnet Generator",
-      "price": "$27.00",
-      "file": "products/asset_2_20261218.html",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "Guam Resource: Personal AI Agent Starter",
-      "category": "Guam Resource",
-      "topic": "Personal AI Agent Starter",
-      "price": "$27.00",
-      "file": "products/asset_3_20261218.html",
+      "file": "products/asset_3_20261219.html",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2123@icloud.com",
