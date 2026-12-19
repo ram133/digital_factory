@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T00:11:25.487754",
+  "timestamp": "2026-12-19T23:47:03.000264",
   "payment_policy": "PayPal email + phone number only. No other processors.",
   "paypal": "crh2123@icloud.com",
   "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963",
@@ -17,10 +17,10 @@
   ],
   "products": [
     {
-      "title": "Micro SaaS Starter: Quantum Mind Map",
-      "category": "Micro SaaS Starter",
-      "topic": "Quantum Mind Map",
-      "price": "$27.00",
+      "title": "PWA Tool: Prompt Library for Builders",
+      "category": "PWA Tool",
+      "topic": "Prompt Library for Builders",
+      "price": "$39.00",
       "file": "products/asset_1_20261219.html",
       "payment": {
         "method": "PayPal email + phone only",
@@ -29,10 +29,10 @@
       }
     },
     {
-      "title": "Local Business Asset: Cross-Post Automation Pack",
-      "category": "Local Business Asset",
-      "topic": "Cross-Post Automation Pack",
-      "price": "$29.00",
+      "title": "Guam Resource: Lead Magnet Generator",
+      "category": "Guam Resource",
+      "topic": "Lead Magnet Generator",
+      "price": "$39.00",
       "file": "products/asset_2_20261219.html",
       "payment": {
         "method": "PayPal email + phone only",
@@ -41,10 +41,10 @@
       }
     },
     {
-      "title": "AI Workflow: Daily AI Signal Digest",
+      "title": "AI Workflow: Free-to-Paid Funnel Template",
       "category": "AI Workflow",
-      "topic": "Daily AI Signal Digest",
-      "price": "$39.00",
+      "topic": "Free-to-Paid Funnel Template",
+      "price": "$15.00",
       "file": "products/asset_3_20261219.html",
       "payment": {
         "method": "PayPal email + phone only",
