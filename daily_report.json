@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T23:47:03.000264",
+  "timestamp": "2026-12-21T00:17:02.026344",
   "payment_policy": "PayPal email + phone number only. No other processors.",
   "paypal": "crh2123@icloud.com",
   "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963",
@@ -17,35 +17,35 @@
   ],
   "products": [
     {
-      "title": "PWA Tool: Prompt Library for Builders",
+      "title": "PWA Tool: SEO Content Brief Generator",
       "category": "PWA Tool",
-      "topic": "Prompt Library for Builders",
-      "price": "$39.00",
-      "file": "products/asset_1_20261219.html",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "Guam Resource: Lead Magnet Generator",
-      "category": "Guam Resource",
-      "topic": "Lead Magnet Generator",
-      "price": "$39.00",
-      "file": "products/asset_2_20261219.html",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "AI Workflow: Free-to-Paid Funnel Template",
-      "category": "AI Workflow",
-      "topic": "Free-to-Paid Funnel Template",
+      "topic": "SEO Content Brief Generator",
       "price": "$15.00",
-      "file": "products/asset_3_20261219.html",
+      "file": "products/asset_1_20261221.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Guam Resource: Niche Landing Page Kit",
+      "category": "Guam Resource",
+      "topic": "Niche Landing Page Kit",
+      "price": "$19.00",
+      "file": "products/asset_2_20261221.html",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2123@icloud.com",
+        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Prompt Pack: Task Automation Engine",
+      "category": "Prompt Pack",
+      "topic": "Task Automation Engine",
+      "price": "$29.00",
+      "file": "products/asset_3_20261221.html",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2123@icloud.com",
