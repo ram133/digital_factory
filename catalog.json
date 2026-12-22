@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T00:17:02.026479",
+  "last_updated": "2026-12-22T02:36:34.647593",
   "payment": {
     "paypal": "crh2123@icloud.com",
     "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
@@ -18,11 +18,11 @@
   ],
   "latest_products": [
     {
-      "title": "PWA Tool: SEO Content Brief Generator",
+      "title": "PWA Tool: Habit Tracker PWA",
       "category": "PWA Tool",
-      "topic": "SEO Content Brief Generator",
+      "topic": "Habit Tracker PWA",
       "price": "$15.00",
-      "file": "products/asset_1_20261221.html",
+      "file": "products/asset_1_20261222.html",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2123@icloud.com",
@@ -30,11 +30,11 @@
       }
     },
     {
-      "title": "Guam Resource: Niche Landing Page Kit",
+      "title": "Guam Resource: One-Click Content Calendar",
       "category": "Guam Resource",
-      "topic": "Niche Landing Page Kit",
-      "price": "$19.00",
-      "file": "products/asset_2_20261221.html",
+      "topic": "One-Click Content Calendar",
+      "price": "$39.00",
+      "file": "products/asset_2_20261222.html",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2123@icloud.com",
@@ -42,11 +42,11 @@
       }
     },
     {
-      "title": "Prompt Pack: Task Automation Engine",
-      "category": "Prompt Pack",
-      "topic": "Task Automation Engine",
-      "price": "$29.00",
-      "file": "products/asset_3_20261221.html",
+      "title": "AI Workflow: Simple CRM Spreadsheet System",
+      "category": "AI Workflow",
+      "topic": "Simple CRM Spreadsheet System",
+      "price": "$19.00",
+      "file": "products/asset_3_20261222.html",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2123@icloud.com",
