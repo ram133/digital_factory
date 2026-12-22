@@ -1,7 +1,7 @@
 {
   "last_updated": "2026-12-22T02:36:34.647593",
   "payment": {
-    "paypal": "crh2123@icloud.com",
+    "paypal": "crh2509@icloud.com",
     "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
   },
   "categories": [
@@ -25,7 +25,7 @@
       "file": "products/asset_1_20261222.html",
       "payment": {
         "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
+        "paypal": "crh2509@icloud.com",
         "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
       }
     },
@@ -37,7 +37,7 @@
       "file": "products/asset_2_20261222.html",
       "payment": {
         "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
+        "paypal": "crh2509@icloud.com",
         "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
       }
     },
@@ -49,7 +49,7 @@
       "file": "products/asset_3_20261222.html",
       "payment": {
         "method": "PayPal email + phone only",
-        "paypal": "crh2123@icloud.com",
+        "paypal": "crh2509@icloud.com",
         "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
       }
     }

@@ -84,9 +84,9 @@ Quick wins you can do today:
 | Method | Details |
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2123@icloud.com |
+| **Email** | 3659745@gmail.com · crh2509@icloud.com |
 | **Website** | [ray.services](https://www.ray.services) |
-| **PayPal** | crh2123@icloud.com |
+| **PayPal** | crh2509@icloud.com |
 | **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
 | **Live 1-on-1** | $1/minute — AI automation, agents, prompt engineering |
 

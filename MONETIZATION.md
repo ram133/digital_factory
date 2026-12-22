@@ -3,8 +3,8 @@
 Strict free-resources-only system.  
 **Payment policy (non-negotiable):** The only payment method listed anywhere is PayPal email + phone number. No payment buttons, no other processors, no checkout flows.
 
-**PayPal:** crh2123@icloud.com  
-**Email:** crh2509@icloud.com · crh2123@icloud.com  
+**PayPal:** crh2509@icloud.com  
+**Email:** crh2509@icloud.com · crh2509@icloud.com  
 **Phone / Signal:** +1 (671) 685-9138 · +1 (671) 456-6963
 
 ---

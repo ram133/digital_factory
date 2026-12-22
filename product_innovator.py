@@ -54,7 +54,7 @@ NICHE_TOPICS = [
 ]
 
 # STRICT payment policy — only list these. Never use payment buttons or other processors.
-PAYPAL_EMAIL = "crh2123@icloud.com"
+PAYPAL_EMAIL = "crh2509@icloud.com"
 PHONE_NUMBERS = "+1 (671) 685-9138 · +1 (671) 456-6963"
 
 def generate_dynamic_products(num_products: int = 3):
