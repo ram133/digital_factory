@@ -83,7 +83,7 @@ Quick wins you can do today:
 
 | Method | Details |
 |--------|---------|
-| **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
+| **Phone / Signal** | +1 (671) 456-6963 |
 | **Email** | 3659745@gmail.com · crh2509@icloud.com |
 | **Website** | [ray.services](https://www.ray.services) |
 | **PayPal** | crh2509@icloud.com |
