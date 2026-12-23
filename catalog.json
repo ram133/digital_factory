@@ -2,7 +2,7 @@
   "last_updated": "2026-12-23T01:09:02.184951",
   "payment": {
     "paypal": "crh2509@icloud.com",
-    "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+    "phone": "+1 (671) 456-6963"
   },
   "categories": [
     "PWA Tool",
@@ -26,7 +26,7 @@
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+        "phone": "+1 (671) 456-6963"
       }
     },
     {
@@ -38,7 +38,7 @@
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+        "phone": "+1 (671) 456-6963"
       }
     },
     {
@@ -50,7 +50,7 @@
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 685-9138 \u00b7 +1 (671) 456-6963"
+        "phone": "+1 (671) 456-6963"
       }
     }
   ]
