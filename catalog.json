@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T01:09:02.184951",
+  "last_updated": "2026-12-24T01:14:43.315615",
   "payment": {
     "paypal": "crh2509@icloud.com",
     "phone": "+1 (671) 456-6963"
@@ -18,11 +18,12 @@
   ],
   "latest_products": [
     {
-      "title": "Digital Template: Guam Tourism Mini Guide",
-      "category": "Digital Template",
+      "title": "PWA Tool: Guam Tourism Mini Guide",
+      "category": "PWA Tool",
       "topic": "Guam Tourism Mini Guide",
-      "price": "$19.00",
-      "file": "products/asset_1_20261223.html",
+      "price": "$27.00",
+      "sales_page": "products/asset_1_20261224.html",
+      "product_file": "products/asset_1_20261224.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -30,11 +31,12 @@
       }
     },
     {
-      "title": "Guam Resource: Cross-Post Automation Pack",
-      "category": "Guam Resource",
-      "topic": "Cross-Post Automation Pack",
-      "price": "$19.00",
-      "file": "products/asset_2_20261223.html",
+      "title": "PWA Tool: Habit Tracker PWA",
+      "category": "PWA Tool",
+      "topic": "Habit Tracker PWA",
+      "price": "$27.00",
+      "sales_page": "products/asset_2_20261224.html",
+      "product_file": "products/asset_2_20261224.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -42,11 +44,12 @@
       }
     },
     {
-      "title": "AI Workflow: Affiliate Deal Tracker",
+      "title": "AI Workflow: Quantum Mind Map",
       "category": "AI Workflow",
-      "topic": "Affiliate Deal Tracker",
-      "price": "$15.00",
-      "file": "products/asset_3_20261223.html",
+      "topic": "Quantum Mind Map",
+      "price": "$39.00",
+      "sales_page": "products/asset_3_20261224.html",
+      "product_file": "products/asset_3_20261224.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
