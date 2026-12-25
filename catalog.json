@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T01:14:43.315615",
+  "last_updated": "2026-12-25T01:09:54.999892",
   "payment": {
     "paypal": "crh2509@icloud.com",
     "phone": "+1 (671) 456-6963"
@@ -18,12 +18,25 @@
   ],
   "latest_products": [
     {
-      "title": "PWA Tool: Guam Tourism Mini Guide",
+      "title": "PWA Tool: One-Click Content Calendar",
       "category": "PWA Tool",
+      "topic": "One-Click Content Calendar",
+      "price": "$27.00",
+      "sales_page": "products/asset_1_20261225.html",
+      "product_file": "products/asset_1_20261225.md",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2509@icloud.com",
+        "phone": "+1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Guam Resource: Guam Tourism Mini Guide",
+      "category": "Guam Resource",
       "topic": "Guam Tourism Mini Guide",
-      "price": "$27.00",
-      "sales_page": "products/asset_1_20261224.html",
-      "product_file": "products/asset_1_20261224.md",
+      "price": "$29.00",
+      "sales_page": "products/asset_2_20261225.html",
+      "product_file": "products/asset_2_20261225.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -31,25 +44,12 @@
       }
     },
     {
-      "title": "PWA Tool: Habit Tracker PWA",
-      "category": "PWA Tool",
-      "topic": "Habit Tracker PWA",
-      "price": "$27.00",
-      "sales_page": "products/asset_2_20261224.html",
-      "product_file": "products/asset_2_20261224.md",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "AI Workflow: Quantum Mind Map",
+      "title": "AI Workflow: Task Automation Engine",
       "category": "AI Workflow",
-      "topic": "Quantum Mind Map",
+      "topic": "Task Automation Engine",
       "price": "$39.00",
-      "sales_page": "products/asset_3_20261224.html",
-      "product_file": "products/asset_3_20261224.md",
+      "sales_page": "products/asset_3_20261225.html",
+      "product_file": "products/asset_3_20261225.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
