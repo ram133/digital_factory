@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T01:09:54.999785",
+  "timestamp": "2026-12-26T00:59:09.661953",
   "payment_policy": "PayPal email + phone number only. No other processors.",
   "paypal": "crh2509@icloud.com",
   "phone": "+1 (671) 456-6963",
@@ -17,25 +17,25 @@
   ],
   "products": [
     {
-      "title": "PWA Tool: One-Click Content Calendar",
+      "title": "PWA Tool: Telegram Bot Starter",
       "category": "PWA Tool",
+      "topic": "Telegram Bot Starter",
+      "price": "$19.00",
+      "sales_page": "products/asset_1_20261226.html",
+      "product_file": "products/asset_1_20261226.md",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2509@icloud.com",
+        "phone": "+1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Prompt Pack: One-Click Content Calendar",
+      "category": "Prompt Pack",
       "topic": "One-Click Content Calendar",
-      "price": "$27.00",
-      "sales_page": "products/asset_1_20261225.html",
-      "product_file": "products/asset_1_20261225.md",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "Guam Resource: Guam Tourism Mini Guide",
-      "category": "Guam Resource",
-      "topic": "Guam Tourism Mini Guide",
       "price": "$29.00",
-      "sales_page": "products/asset_2_20261225.html",
-      "product_file": "products/asset_2_20261225.md",
+      "sales_page": "products/asset_2_20261226.html",
+      "product_file": "products/asset_2_20261226.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -43,12 +43,12 @@
       }
     },
     {
-      "title": "AI Workflow: Task Automation Engine",
+      "title": "AI Workflow: Simple CRM Spreadsheet System",
       "category": "AI Workflow",
-      "topic": "Task Automation Engine",
-      "price": "$39.00",
-      "sales_page": "products/asset_3_20261225.html",
-      "product_file": "products/asset_3_20261225.md",
+      "topic": "Simple CRM Spreadsheet System",
+      "price": "$15.00",
+      "sales_page": "products/asset_3_20261226.html",
+      "product_file": "products/asset_3_20261226.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
