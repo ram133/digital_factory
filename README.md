@@ -2,6 +2,8 @@
 
 **The free-to-paid engine for building, shipping, and monetizing digital products — 100% free infrastructure.**
 
+> **Central hub:** [Digital Factory Growth OS](https://github.com/ram133/growth-os)
+
 Live catalog → [ram133.github.io/digital_factory](https://ram133.github.io/digital_factory/)  
 Zero-cost entry → [start-here](https://github.com/ram133/start-here)  
 Profile → [github.com/ram133](https://github.com/ram133)
@@ -14,9 +16,11 @@ Profile → [github.com/ram133](https://github.com/ram133)
 
 | Resource | What you get | Link |
 |----------|--------------|------|
+| **Growth OS** | Free discovery hub & referral engine | [growth-os](https://github.com/ram133/growth-os) |
 | **Start Here** | Free tools, newsletter, starters | [start-here](https://github.com/ram133/start-here) |
 | **NEWS** | Free daily AI newsletter (auto 6 AM ChST) | [NEWS](https://github.com/ram133/NEWS) · [Live](https://ram133.github.io/NEWS/) |
 | **Affiliates27bot** | Open-source Telegram affiliate/referral bot | [Affiliates27bot](https://github.com/ram133/Affiliates27bot) · [Bot](https://t.me/Affiliates27bot) |
+| **GuammenBot** | Free Guam/Pacific youth Telegram bot | [guammenbot](https://github.com/ram133/guammenbot) · [Bot](https://t.me/guammenbot) |
 | **Flex AI** | Personal AI leverage system | [flex-ai](https://github.com/ram133/flex-ai) |
 | **GROK** | Personal AI Agent Toolkit | [GROK](https://github.com/ram133/GROK) · [Live](https://ram133.github.io/GROK/) |
 | **Cross-Post Automation** | Post once → publish everywhere (free) | [cross-post-automation](https://github.com/ram133/cross-post-automation) |
