@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T00:59:09.661953",
+  "timestamp": "2026-12-27T00:27:48.838736",
   "payment_policy": "PayPal email + phone number only. No other processors.",
   "paypal": "crh2509@icloud.com",
   "phone": "+1 (671) 456-6963",
@@ -17,12 +17,12 @@
   ],
   "products": [
     {
-      "title": "PWA Tool: Telegram Bot Starter",
+      "title": "PWA Tool: Niche Landing Page Kit",
       "category": "PWA Tool",
-      "topic": "Telegram Bot Starter",
-      "price": "$19.00",
-      "sales_page": "products/asset_1_20261226.html",
-      "product_file": "products/asset_1_20261226.md",
+      "topic": "Niche Landing Page Kit",
+      "price": "$9.00",
+      "sales_page": "products/asset_1_20261227.html",
+      "product_file": "products/asset_1_20261227.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -30,12 +30,12 @@
       }
     },
     {
-      "title": "Prompt Pack: One-Click Content Calendar",
-      "category": "Prompt Pack",
-      "topic": "One-Click Content Calendar",
-      "price": "$29.00",
-      "sales_page": "products/asset_2_20261226.html",
-      "product_file": "products/asset_2_20261226.md",
+      "title": "Guam Resource: Cross-Post Automation Pack",
+      "category": "Guam Resource",
+      "topic": "Cross-Post Automation Pack",
+      "price": "$9.00",
+      "sales_page": "products/asset_2_20261227.html",
+      "product_file": "products/asset_2_20261227.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -43,12 +43,12 @@
       }
     },
     {
-      "title": "AI Workflow: Simple CRM Spreadsheet System",
+      "title": "AI Workflow: Guam Tourism Mini Guide",
       "category": "AI Workflow",
-      "topic": "Simple CRM Spreadsheet System",
-      "price": "$15.00",
-      "sales_page": "products/asset_3_20261226.html",
-      "product_file": "products/asset_3_20261226.md",
+      "topic": "Guam Tourism Mini Guide",
+      "price": "$29.00",
+      "sales_page": "products/asset_3_20261227.html",
+      "product_file": "products/asset_3_20261227.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
