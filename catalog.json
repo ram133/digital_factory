@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T00:27:48.838935",
+  "last_updated": "2026-12-28T00:46:44.379978",
   "payment": {
     "paypal": "crh2509@icloud.com",
     "phone": "+1 (671) 456-6963"
@@ -18,38 +18,38 @@
   ],
   "latest_products": [
     {
+      "title": "PWA Tool: One-Click Content Calendar",
+      "category": "PWA Tool",
+      "topic": "One-Click Content Calendar",
+      "price": "$39.00",
+      "sales_page": "products/asset_1_20261228.html",
+      "product_file": "products/asset_1_20261228.md",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2509@icloud.com",
+        "phone": "+1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Guam Resource: Affiliate Deal Tracker",
+      "category": "Guam Resource",
+      "topic": "Affiliate Deal Tracker",
+      "price": "$15.00",
+      "sales_page": "products/asset_2_20261228.html",
+      "product_file": "products/asset_2_20261228.md",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2509@icloud.com",
+        "phone": "+1 (671) 456-6963"
+      }
+    },
+    {
       "title": "PWA Tool: Niche Landing Page Kit",
       "category": "PWA Tool",
       "topic": "Niche Landing Page Kit",
       "price": "$9.00",
-      "sales_page": "products/asset_1_20261227.html",
-      "product_file": "products/asset_1_20261227.md",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "Guam Resource: Cross-Post Automation Pack",
-      "category": "Guam Resource",
-      "topic": "Cross-Post Automation Pack",
-      "price": "$9.00",
-      "sales_page": "products/asset_2_20261227.html",
-      "product_file": "products/asset_2_20261227.md",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "AI Workflow: Guam Tourism Mini Guide",
-      "category": "AI Workflow",
-      "topic": "Guam Tourism Mini Guide",
-      "price": "$29.00",
-      "sales_page": "products/asset_3_20261227.html",
-      "product_file": "products/asset_3_20261227.md",
+      "sales_page": "products/asset_3_20261228.html",
+      "product_file": "products/asset_3_20261228.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
