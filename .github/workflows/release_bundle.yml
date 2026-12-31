@@ -14,7 +14,7 @@ jobs:
       - name: Zip Digital Products
         run: zip -r digital_factory_bundle.zip . -x "*.git*"
       - name: Publish Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: bundle-${{ github.run_number }}
           name: digital_factory Digital Bundle v${{ github.run_number }}
