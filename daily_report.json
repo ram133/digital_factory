@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T01:48:14.398012",
+  "timestamp": "2026-12-31T01:32:54.795107",
   "payment_policy": "PayPal email + phone number only. No other processors.",
   "paypal": "crh2509@icloud.com",
   "phone": "+1 (671) 456-6963",
@@ -17,12 +17,12 @@
   ],
   "products": [
     {
-      "title": "Automation Kit: Affiliate Deal Tracker",
-      "category": "Automation Kit",
-      "topic": "Affiliate Deal Tracker",
-      "price": "$9.00",
-      "sales_page": "products/asset_1_20261230.html",
-      "product_file": "products/asset_1_20261230.md",
+      "title": "PWA Tool: SEO Content Brief Generator",
+      "category": "PWA Tool",
+      "topic": "SEO Content Brief Generator",
+      "price": "$27.00",
+      "sales_page": "products/asset_1_20261231.html",
+      "product_file": "products/asset_1_20261231.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -30,12 +30,12 @@
       }
     },
     {
-      "title": "Guam Resource: One-Click Content Calendar",
+      "title": "Guam Resource: Local Service Directory",
       "category": "Guam Resource",
-      "topic": "One-Click Content Calendar",
-      "price": "$29.00",
-      "sales_page": "products/asset_2_20261230.html",
-      "product_file": "products/asset_2_20261230.md",
+      "topic": "Local Service Directory",
+      "price": "$27.00",
+      "sales_page": "products/asset_2_20261231.html",
+      "product_file": "products/asset_2_20261231.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -43,12 +43,12 @@
       }
     },
     {
-      "title": "AI Workflow: Cross-Post Automation Pack",
+      "title": "AI Workflow: Simple CRM Spreadsheet System",
       "category": "AI Workflow",
-      "topic": "Cross-Post Automation Pack",
-      "price": "$19.00",
-      "sales_page": "products/asset_3_20261230.html",
-      "product_file": "products/asset_3_20261230.md",
+      "topic": "Simple CRM Spreadsheet System",
+      "price": "$39.00",
+      "sales_page": "products/asset_3_20261231.html",
+      "product_file": "products/asset_3_20261231.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
