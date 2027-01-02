@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T01:49:51.178905",
+  "last_updated": "2027-01-02T01:51:55.799660",
   "payment": {
     "paypal": "crh2509@icloud.com",
     "phone": "+1 (671) 456-6963"
@@ -18,12 +18,25 @@
   ],
   "latest_products": [
     {
-      "title": "PWA Tool: Affiliate Deal Tracker",
+      "title": "PWA Tool: Personal AI Agent Starter",
       "category": "PWA Tool",
+      "topic": "Personal AI Agent Starter",
+      "price": "$27.00",
+      "sales_page": "products/asset_1_20270102.html",
+      "product_file": "products/asset_1_20270102.md",
+      "payment": {
+        "method": "PayPal email + phone only",
+        "paypal": "crh2509@icloud.com",
+        "phone": "+1 (671) 456-6963"
+      }
+    },
+    {
+      "title": "Guam Resource: Affiliate Deal Tracker",
+      "category": "Guam Resource",
       "topic": "Affiliate Deal Tracker",
       "price": "$9.00",
-      "sales_page": "products/asset_1_20270101.html",
-      "product_file": "products/asset_1_20270101.md",
+      "sales_page": "products/asset_2_20270102.html",
+      "product_file": "products/asset_2_20270102.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
@@ -31,25 +44,12 @@
       }
     },
     {
-      "title": "Guam Resource: Cross-Post Automation Pack",
-      "category": "Guam Resource",
-      "topic": "Cross-Post Automation Pack",
-      "price": "$27.00",
-      "sales_page": "products/asset_2_20270101.html",
-      "product_file": "products/asset_2_20270101.md",
-      "payment": {
-        "method": "PayPal email + phone only",
-        "paypal": "crh2509@icloud.com",
-        "phone": "+1 (671) 456-6963"
-      }
-    },
-    {
-      "title": "AI Workflow: SEO Content Brief Generator",
+      "title": "AI Workflow: Habit Tracker PWA",
       "category": "AI Workflow",
-      "topic": "SEO Content Brief Generator",
-      "price": "$29.00",
-      "sales_page": "products/asset_3_20270101.html",
-      "product_file": "products/asset_3_20270101.md",
+      "topic": "Habit Tracker PWA",
+      "price": "$27.00",
+      "sales_page": "products/asset_3_20270102.html",
+      "product_file": "products/asset_3_20270102.md",
       "payment": {
         "method": "PayPal email + phone only",
         "paypal": "crh2509@icloud.com",
